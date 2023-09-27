@@ -8,7 +8,7 @@
 - A a user, I should be able to view trends about the tasks.
 
 ### Tasks
- <table>
+<table>
 <thead>
   <tr>
     <th>Priority</th>
@@ -19,34 +19,43 @@
 </thead>
 <tbody>
   <tr>
-    <td></td>
+    <td>P0</td>
     <td>Create Tasks</td>
     <td>
       <div>
          Create recurring tasks at frequency:
-           <li> Daily </li>
-           <li> Every Weekdays </li>
-           <li> Every Weekend </li>
-           <li> Specific days in a week </li>
-      </div>
-      <div> 
+            <li> Daily </li>
+            <li> Every Weekdays </li>
+            <li> Every Weekend </li>
+            <li> Specific days in a week </li>
         Create one time tasks
       </div>
     </td>
     <td></td>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>P0</td>
+    <td>View Tasks</td>
+    <td>
+      See task on a daily basis. <br>
+      See tasks for the entire week. <br>
+      Add one time tasks while viewing daily tasks.
+    </td>
     <td></td>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>P1</td>
+    <td>Trends</td>
+    <td>
+      Frequency of tasks completed based on user selection <br>
+      View recurring tasks in concentric circles <br>
+      User filters 
+    </td> 
     <td></td>
   </tr>
 </tbody>
 </table>
+
+### Experience Designs
+### Tech Designs
  
