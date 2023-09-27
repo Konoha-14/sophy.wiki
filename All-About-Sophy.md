@@ -1,13 +1,13 @@
-## Sophy Foundations:
+### Sophy Foundations:
 - Be an assistant that helps you track your tasks and habits.
 
-## Use Cases:
+### Use Cases:
 - As a user, I should be able to create recurring tasks at any frequency: daily, weekdays, specific days of the week.
 - As a user, I should be able to create one time tasks.
 - As a user, I should be able to view tasks breakdown by the day.
 - A a user, I should be able to view trends about the tasks.
 
-## Tasks
+### Tasks
  <table>
 <thead>
   <tr>
