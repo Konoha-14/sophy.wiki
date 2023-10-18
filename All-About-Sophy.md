@@ -57,5 +57,6 @@
 </table>
 
 ### Experience Designs
+
 ### Tech Designs
- 
+ <img width="947" alt="Screenshot 2023-10-19 at 2 14 42 AM" src="https://github.com/Konoha-14/sophy/assets/25973629/69c33454-b5bd-449d-bcdb-8ae4249de769">
